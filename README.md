@@ -82,16 +82,22 @@ swift run LLMNotch
 
 ### For End Users
 
-This repo does not yet ship a signed `.app` bundle.
+Build a distributable `.app` bundle from the repo root:
 
-The intended install flow is:
+```bash
+./scripts/build-app.sh
+open dist/LLMNotch.app
+```
 
-1. Download `LLMNotch.app`
-2. Move it to `/Applications`
-3. Launch it once and allow it through macOS security prompts if needed
-4. Optionally add it to Login Items
+Then move `dist/LLMNotch.app` into `/Applications`.
 
-Until that packaging work is done, `swift run LLMNotch` is the supported launch path.
+Optional signing:
+
+```bash
+APPLE_SIGN_IDENTITY="Developer ID Application: Your Name (TEAMID)" ./scripts/build-app.sh
+```
+
+Without signing, the app bundle is still useful for local distribution and testing, but macOS may warn on first launch.
 
 ## Usage
 
@@ -103,21 +109,14 @@ The panel position is persisted between launches.
 
 ## Distribution Notes
 
-Right now this project is a Swift package intended for local development and iteration.
+This repo now includes a bundling script that produces `dist/LLMNotch.app` from the Swift package build output.
 
-For broader distribution, the next step is to wrap it as a signed `.app` bundle so users can:
+Recommended work before a public release:
 
-- launch it by double-clicking
-- place it in `/Applications`
-- add it to Login Items
-- distribute it without requiring `swift run`
-
-Recommended packaging work before public release:
-
-- create a proper `.app` target
-- add code signing and notarization
-- add an app icon
-- ship a simple release zip or dmg
+- add a proper app icon in `App/Resources`
+- sign with Developer ID
+- notarize the app
+- ship a release zip or dmg
 - include screenshots in the README and release notes
 
 ## Privacy
@@ -138,7 +137,6 @@ Current sources:
 
 ## Roadmap
 
-- package LLMNotch as a normal macOS `.app`
 - add login-on-startup support
 - improve Claude/Codex activity detection accuracy
 - add a lightweight preferences screen
