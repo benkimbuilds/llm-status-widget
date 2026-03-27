@@ -153,3 +153,4 @@ Open the package in Xcode if you want to inspect, sign, archive, or package it a
 open Package.swift
 ```
 # llm-status-widget
+# llm-status-widget
