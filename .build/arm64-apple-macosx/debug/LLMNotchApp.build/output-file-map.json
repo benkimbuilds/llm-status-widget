@@ -1,0 +1,41 @@
+{
+  "": {
+    "swift-dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/master.swiftdeps"
+  },
+  "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/LLMNotchApp.swift": {
+    "dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/LLMNotchApp.d",
+    "object": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/LLMNotchApp.swift.o",
+    "swiftmodule": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/LLMNotchApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/LLMNotchApp.swiftdeps"
+  },
+  "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Models.swift": {
+    "dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Models.d",
+    "object": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Models.swift.o",
+    "swiftmodule": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Models.swiftdeps"
+  },
+  "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/NotchPanelController.swift": {
+    "dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/NotchPanelController.d",
+    "object": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/NotchPanelController.swift.o",
+    "swiftmodule": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/NotchPanelController~partial.swiftmodule",
+    "swift-dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/NotchPanelController.swiftdeps"
+  },
+  "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/ReadySessionsStore.swift": {
+    "dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/ReadySessionsStore.d",
+    "object": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/ReadySessionsStore.swift.o",
+    "swiftmodule": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/ReadySessionsStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/ReadySessionsStore.swiftdeps"
+  },
+  "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/SessionDetector.swift": {
+    "dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/SessionDetector.d",
+    "object": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/SessionDetector.swift.o",
+    "swiftmodule": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/SessionDetector~partial.swiftmodule",
+    "swift-dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/SessionDetector.swiftdeps"
+  },
+  "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Views.swift": {
+    "dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Views.d",
+    "object": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Views.swift.o",
+    "swiftmodule": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Views~partial.swiftmodule",
+    "swift-dependencies": "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Views.swiftdeps"
+  }
+}

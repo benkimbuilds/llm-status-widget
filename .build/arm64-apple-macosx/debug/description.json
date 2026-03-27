@@ -1,0 +1,334 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.LLMNotchApp-arm64-apple-macosx14.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/sources",
+      "importPath" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/LLMNotchApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/NotchPanelController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/ReadySessionsStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/SessionDetector.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Views.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "LLMNotchApp",
+      "moduleOutputPath" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/Modules/LLMNotchApp.swiftmodule",
+      "objects" : [
+        "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/LLMNotchApp.swift.o",
+        "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Models.swift.o",
+        "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/NotchPanelController.swift.o",
+        "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/ReadySessionsStore.swift.o",
+        "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/SessionDetector.swift.o",
+        "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Views.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-index-store-path",
+        "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "LLMNotchApp_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "6",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.1.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.1.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "llm_notch"
+      ],
+      "outputFileMapPath" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/LLMNotchApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/NotchPanelController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/ReadySessionsStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/SessionDetector.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Views.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/Modules/LLMNotchApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/LLMNotchApp.swift",
+        "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Models.swift",
+        "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/NotchPanelController.swift",
+        "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/ReadySessionsStore.swift",
+        "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/SessionDetector.swift",
+        "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Views.swift"
+      ],
+      "tempsPath" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "LLMNotchApp" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "LLMNotchApp",
+      "-package-name",
+      "llm_notch",
+      "-incremental",
+      "-c",
+      "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/LLMNotchApp.swift",
+      "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Models.swift",
+      "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/NotchPanelController.swift",
+      "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/ReadySessionsStore.swift",
+      "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/SessionDetector.swift",
+      "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Views.swift",
+      "-I",
+      "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-index-store-path",
+      "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "LLMNotchApp_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "6",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.1.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.1.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "llm_notch",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "LLMNotchApp" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "writeCommands" : {
+    "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotch-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotch-entitlement.plist"
+    },
+    "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotch.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/LLMNotchApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/NotchPanelController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/ReadySessionsStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/SessionDetector.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/Views.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotch.product/Objects.LinkFileList"
+    },
+    "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/LLMNotchApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/NotchPanelController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/ReadySessionsStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/SessionDetector.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/locke/code/play/llm-notch/Sources/LLMNotchApp/Views.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/LLMNotchApp.build/sources"
+    },
+    "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/locke/code/play/llm-notch/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
